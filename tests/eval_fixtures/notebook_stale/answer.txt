@@ -1,0 +1,1 @@
+The analysis loads metadata and reports significant proteins. It uses a paired statistical test with adjusted p-value < 0.05. Results include direction of change, overlap, unique proteins, and a figure. The biological interpretation is cautious.

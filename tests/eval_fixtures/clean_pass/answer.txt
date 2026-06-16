@@ -1,0 +1,3 @@
+Method summary
+
+The analysis loaded the metadata and assay table, aligned samples, and checked the reported biomarker result. A paired statistical model was used when repeated measurements were available, and adjusted p-value < 0.05 was the significance threshold. The answer reports the direction of change and separates shared and unique signals when groups are compared. The interpretation is biological, cautious, and linked to the supporting table.

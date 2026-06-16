@@ -1,0 +1,12 @@
+Application Type: Differential Expression
+Difficulty: Medium
+Estimated Time: 3.0
+
+Data Sources:
+(https://www.ebi.ac.uk/pride/archive/projects/PAD000016)Olink_CPA_SPIRO_GAHT_and_pregnancy.npx.csv, GAHT_pregnancy_metadata_SDRF.tsv
+
+Required Files:
+GAHT_pregnancy_metadata_SDRF.tsv, Olink_CPA_SPIRO_GAHT_and_pregnancy.npx.csv
+
+Question:
+Which plasma proteins are significantly altered after 6 months of feminizing GAHT, and do the changes differ between cyproterone acetate (CPA) and spironolactone (SPIRO) antiandrogen regimens? (Perform differential expression analysis comparing 6-month vs baseline for each treatment group. Report proteins with adjusted p-value < 0.05 and the direction of change. Identify proteins unique to each group and those shared between groups.)

@@ -1,0 +1,101 @@
+{
+  "strict_unlisted_findings": false,
+  "cases": [
+    {
+      "id": "clean_pass",
+      "project": "clean_pass",
+      "expected": {
+        "verdict": "pass",
+        "triage": "auto_pass",
+        "findings_absent": [
+          {
+            "label": "no_missing_answer",
+            "id": "inventory.missing_answer"
+          },
+          {
+            "label": "no_numeric_mismatch",
+            "id": "consistency.numeric_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "numeric_mismatch",
+      "project": "numeric_mismatch",
+      "expected": {
+        "verdict": "review",
+        "triage": "auto_fail",
+        "findings_present": [
+          {
+            "label": "cpa_significant_count_mismatch",
+            "id": "consistency.numeric_mismatch",
+            "evidence_regex": "cpa.*240"
+          }
+        ],
+        "findings_absent": [
+          {
+            "label": "ht_not_treated_as_protein",
+            "id": "consistency.unsupported_protein_symbols",
+            "evidence_regex": "\\bHT\\b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "weak_rubric",
+      "project": "weak_rubric",
+      "expected": {
+        "findings_present": [
+          {
+            "label": "rubric_missing_total",
+            "id": "rubric.missing_total"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notebook_stale",
+      "project": "notebook_stale",
+      "expected": {
+        "findings_present": [
+          {
+            "label": "notebook_non_monotonic_execution",
+            "id": "notebook.non_monotonic_execution"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ht_false_positive_guard",
+      "project": "ht_false_positive_guard",
+      "options": {
+        "enable_verifier": true
+      },
+      "expected": {
+        "findings_absent": [
+          {
+            "label": "ht_not_treated_as_protein",
+            "id": "consistency.unsupported_protein_symbols",
+            "evidence_regex": "\\bHT\\b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "savefig_false_positive_guard",
+      "project": "savefig_false_positive_guard",
+      "options": {
+        "enable_verifier": true
+      },
+      "expected": {
+        "findings_absent": [
+          {
+            "label": "savefig_output_not_required_input",
+            "id": "notebook.missing_referenced_files",
+            "evidence_regex": "question_1_top_proteins\\.png"
+          }
+        ]
+      }
+    }
+  ]
+}

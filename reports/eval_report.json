@@ -1,0 +1,404 @@
+{
+  "manifest_path": "/Users/lijietu/Documents/bio_project/tests/eval_fixtures/manifest.json",
+  "profiles": [
+    {
+      "profile": "deterministic",
+      "overall_audited": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "by_finding_id": {
+        "consistency.numeric_mismatch": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "notebook.non_monotonic_execution": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "rubric.missing_total": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "by_label": {
+        "cpa_significant_count_mismatch": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "notebook_non_monotonic_execution": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "rubric_missing_total": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "by_agent": {
+        "consistency": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "notebook": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "rubric": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "false_positive_watchlist": [],
+      "unlabeled_emissions": [
+        {
+          "case_id": "numeric_mismatch",
+          "label": "unlabeled",
+          "id": "answer.incomplete_protein_listing",
+          "agent": "answer",
+          "severity": "medium",
+          "confidence": 0.78,
+          "title": "Answer likely lacks a complete protein-level result list",
+          "evidence": "Only 9 protein-like symbols were detected in the answer."
+        },
+        {
+          "case_id": "numeric_mismatch",
+          "label": "unlabeled",
+          "id": "consistency.unsupported_generic_numeric_claim",
+          "agent": "consistency",
+          "severity": "medium",
+          "confidence": 0.82,
+          "title": "Answer contains numeric claim not found in notebook",
+          "evidence": "Could not find support for generic:count:features_measured=73. Evidence: - A total of 73 proteins showed significant changes in the SPIRO group."
+        },
+        {
+          "case_id": "weak_rubric",
+          "label": "unlabeled",
+          "id": "planner.unknown_task_type",
+          "agent": "planner",
+          "severity": "info",
+          "confidence": 0.6,
+          "title": "Task type could not be inferred",
+          "evidence": "The planner did not identify a known scientific task pattern from the available text."
+        },
+        {
+          "case_id": "weak_rubric",
+          "label": "unlabeled",
+          "id": "rubric.missing_dimensions",
+          "agent": "rubric",
+          "severity": "medium",
+          "confidence": 0.78,
+          "title": "Rubric misses important review dimensions",
+          "evidence": "Missing or weakly represented dimensions: data handling, statistical method, multiple testing, result identification, comparison or consistency, visual/reporting, interpretation."
+        },
+        {
+          "case_id": "weak_rubric",
+          "label": "unlabeled",
+          "id": "rubric.no_credit_bands",
+          "agent": "rubric",
+          "severity": "low",
+          "confidence": 0.78,
+          "title": "Rubric lacks credit-band guidance",
+          "evidence": "The rubric does not clearly define full, partial, and no-credit cases."
+        },
+        {
+          "case_id": "weak_rubric",
+          "label": "unlabeled",
+          "id": "scientific.overstrong_interpretation",
+          "agent": "scientific",
+          "severity": "low",
+          "confidence": 0.68,
+          "title": "Interpretation may be stronger than the evidence",
+          "evidence": "The answer uses broad biological language without clear caveats."
+        },
+        {
+          "case_id": "notebook_stale",
+          "label": "unlabeled",
+          "id": "notebook.missing_multiple_testing",
+          "agent": "notebook",
+          "severity": "high",
+          "confidence": 0.88,
+          "title": "Multiple-testing correction was not detected",
+          "evidence": "The prompt/rubric asks for adjusted p-values, but the notebook source does not contain a recognizable correction step."
+        },
+        {
+          "case_id": "notebook_stale",
+          "label": "unlabeled",
+          "id": "notebook.missing_visualization",
+          "agent": "notebook",
+          "severity": "medium",
+          "confidence": 0.82,
+          "title": "No visualization was detected",
+          "evidence": "The rubric asks for a figure, but the notebook has no image outputs or obvious plotting code."
+        },
+        {
+          "case_id": "notebook_stale",
+          "label": "unlabeled",
+          "id": "answer.missing_direction",
+          "agent": "answer",
+          "severity": "medium",
+          "confidence": 0.82,
+          "title": "Answer does not provide result direction",
+          "evidence": "The rubric asks for direction of change, but no increase/decrease language was detected."
+        },
+        {
+          "case_id": "notebook_stale",
+          "label": "unlabeled",
+          "id": "consistency.unsupported_generic_numeric_claim",
+          "agent": "consistency",
+          "severity": "medium",
+          "confidence": 0.82,
+          "title": "Answer contains numeric claim not found in notebook",
+          "evidence": "Could not find support for generic:threshold:p_value=0.05. Evidence: It uses a paired statistical test with adjusted p-value < 0.05."
+        },
+        {
+          "case_id": "ht_false_positive_guard",
+          "label": "unlabeled",
+          "id": "notebook.missing_visualization",
+          "agent": "notebook",
+          "severity": "medium",
+          "confidence": 0.82,
+          "title": "No visualization was detected",
+          "evidence": "The rubric asks for a figure, but the notebook has no image outputs or obvious plotting code."
+        },
+        {
+          "case_id": "ht_false_positive_guard",
+          "label": "unlabeled",
+          "id": "consistency.unsupported_generic_numeric_claim",
+          "agent": "consistency",
+          "severity": "medium",
+          "confidence": 0.82,
+          "title": "Answer contains numeric claim not found in notebook",
+          "evidence": "Could not find support for generic:threshold:p_value=0.05. Evidence: A paired statistical test with adjusted p-value < 0.05 was used."
+        },
+        {
+          "case_id": "savefig_false_positive_guard",
+          "label": "unlabeled",
+          "id": "notebook.missing_multiple_testing",
+          "agent": "notebook",
+          "severity": "high",
+          "confidence": 0.88,
+          "title": "Multiple-testing correction was not detected",
+          "evidence": "The prompt/rubric asks for adjusted p-values, but the notebook source does not contain a recognizable correction step."
+        },
+        {
+          "case_id": "savefig_false_positive_guard",
+          "label": "unlabeled",
+          "id": "consistency.unsupported_generic_numeric_claim",
+          "agent": "consistency",
+          "severity": "medium",
+          "confidence": 0.82,
+          "title": "Answer contains numeric claim not found in notebook",
+          "evidence": "Could not find support for generic:threshold:p_value=0.05. Evidence: It uses a paired statistical test with adjusted p-value < 0.05."
+        }
+      ],
+      "case_expectation_failures": [],
+      "calibration_profile": {
+        "finding_id_overrides": {
+          "consistency.numeric_mismatch": {
+            "confidence": 0.6667,
+            "support": 1,
+            "ready": false
+          },
+          "notebook.non_monotonic_execution": {
+            "confidence": 0.6667,
+            "support": 1,
+            "ready": false
+          },
+          "rubric.missing_total": {
+            "confidence": 0.6667,
+            "support": 1,
+            "ready": false
+          }
+        },
+        "label_overrides": {
+          "cpa_significant_count_mismatch": {
+            "confidence": 0.6667,
+            "support": 1,
+            "ready": false
+          },
+          "notebook_non_monotonic_execution": {
+            "confidence": 0.6667,
+            "support": 1,
+            "ready": false
+          },
+          "rubric_missing_total": {
+            "confidence": 0.6667,
+            "support": 1,
+            "ready": false
+          }
+        },
+        "triage_thresholds": {
+          "critical": 0.75,
+          "high": 0.8,
+          "medium": 0.75
+        }
+      },
+      "llm_semantic_precision": 1.0,
+      "llm_semantic_recall": 1.0,
+      "rejected_finding_count": 0,
+      "llm_added_review_burden": 0,
+      "cases": [
+        {
+          "id": "clean_pass",
+          "project": "/Users/lijietu/Documents/bio_project/tests/eval_fixtures/clean_pass",
+          "verdict": "pass",
+          "triage": "auto_pass",
+          "checks": [
+            {
+              "label": "verdict",
+              "expected": "pass",
+              "actual": "pass",
+              "result": "pass"
+            },
+            {
+              "label": "triage",
+              "expected": "auto_pass",
+              "actual": "auto_pass",
+              "result": "pass"
+            },
+            {
+              "label": "no_missing_answer",
+              "result": "tn",
+              "finding_id": "inventory.missing_answer"
+            },
+            {
+              "label": "no_numeric_mismatch",
+              "result": "tn",
+              "finding_id": "consistency.numeric_mismatch"
+            }
+          ],
+          "llm_checks": []
+        },
+        {
+          "id": "numeric_mismatch",
+          "project": "/Users/lijietu/Documents/bio_project/tests/eval_fixtures/numeric_mismatch",
+          "verdict": "review",
+          "triage": "auto_fail",
+          "checks": [
+            {
+              "label": "verdict",
+              "expected": "review",
+              "actual": "review",
+              "result": "pass"
+            },
+            {
+              "label": "triage",
+              "expected": "auto_fail",
+              "actual": "auto_fail",
+              "result": "pass"
+            },
+            {
+              "label": "cpa_significant_count_mismatch",
+              "result": "tp",
+              "finding_id": "consistency.numeric_mismatch"
+            },
+            {
+              "label": "ht_not_treated_as_protein",
+              "result": "tn",
+              "finding_id": "consistency.unsupported_protein_symbols"
+            }
+          ],
+          "llm_checks": []
+        },
+        {
+          "id": "weak_rubric",
+          "project": "/Users/lijietu/Documents/bio_project/tests/eval_fixtures/weak_rubric",
+          "verdict": "pass",
+          "triage": "needs_human",
+          "checks": [
+            {
+              "label": "rubric_missing_total",
+              "result": "tp",
+              "finding_id": "rubric.missing_total"
+            }
+          ],
+          "llm_checks": []
+        },
+        {
+          "id": "notebook_stale",
+          "project": "/Users/lijietu/Documents/bio_project/tests/eval_fixtures/notebook_stale",
+          "verdict": "review",
+          "triage": "auto_fail",
+          "checks": [
+            {
+              "label": "notebook_non_monotonic_execution",
+              "result": "tp",
+              "finding_id": "notebook.non_monotonic_execution"
+            }
+          ],
+          "llm_checks": []
+        },
+        {
+          "id": "ht_false_positive_guard",
+          "project": "/Users/lijietu/Documents/bio_project/tests/eval_fixtures/ht_false_positive_guard",
+          "verdict": "pass",
+          "triage": "needs_human",
+          "checks": [
+            {
+              "label": "ht_not_treated_as_protein",
+              "result": "tn",
+              "finding_id": "consistency.unsupported_protein_symbols"
+            }
+          ],
+          "llm_checks": []
+        },
+        {
+          "id": "savefig_false_positive_guard",
+          "project": "/Users/lijietu/Documents/bio_project/tests/eval_fixtures/savefig_false_positive_guard",
+          "verdict": "review",
+          "triage": "auto_fail",
+          "checks": [
+            {
+              "label": "savefig_output_not_required_input",
+              "result": "tn",
+              "finding_id": "notebook.missing_referenced_files"
+            }
+          ],
+          "llm_checks": []
+        }
+      ]
+    }
+  ],
+  "profile_count": 1
+}

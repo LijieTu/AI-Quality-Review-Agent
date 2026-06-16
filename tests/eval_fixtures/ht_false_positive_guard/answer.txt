@@ -1,0 +1,3 @@
+Assay summary
+
+The Olink Explore HT dataset was loaded and checked against metadata. The analysis reports significant proteins, direction of change, overlap, and unique group signals. A paired statistical test with adjusted p-value < 0.05 was used. The biological interpretation is cautious and references the supporting table.

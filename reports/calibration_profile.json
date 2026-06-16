@@ -1,0 +1,41 @@
+{
+  "finding_id_overrides": {
+    "consistency.numeric_mismatch": {
+      "confidence": 0.6667,
+      "support": 1,
+      "ready": false
+    },
+    "notebook.non_monotonic_execution": {
+      "confidence": 0.6667,
+      "support": 1,
+      "ready": false
+    },
+    "rubric.missing_total": {
+      "confidence": 0.6667,
+      "support": 1,
+      "ready": false
+    }
+  },
+  "label_overrides": {
+    "cpa_significant_count_mismatch": {
+      "confidence": 0.6667,
+      "support": 1,
+      "ready": false
+    },
+    "notebook_non_monotonic_execution": {
+      "confidence": 0.6667,
+      "support": 1,
+      "ready": false
+    },
+    "rubric_missing_total": {
+      "confidence": 0.6667,
+      "support": 1,
+      "ready": false
+    }
+  },
+  "triage_thresholds": {
+    "critical": 0.75,
+    "high": 0.8,
+    "medium": 0.75
+  }
+}

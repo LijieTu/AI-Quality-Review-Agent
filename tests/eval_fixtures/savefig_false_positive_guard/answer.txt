@@ -1,0 +1,3 @@
+Figure summary
+
+The notebook loads metadata and produces a figure of significant proteins. It uses a paired statistical test with adjusted p-value < 0.05. The answer discusses direction of change, shared overlap, and unique group results. The biological interpretation is cautious and tied to the generated plot.

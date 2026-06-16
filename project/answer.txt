@@ -1,0 +1,17 @@
+Question 1: Which plasma proteins are significantly altered after 6 months of feminizing GAHT, and do changes differ between cyproterone acetate (CPA) and spironolactone (SPIRO) antiandrogen regimens?
+
+Analysis summary
+
+The Olink Explore HT dataset contained paired baseline and 6‑month plasma proteome measurements for participants on feminizing GAHT. Sample labels were used to identify baseline and 6‑month samples for the two treatment groups (CPA‑GAHT and SPIRO‑GAHT). After restructuring the data into a sample × protein matrix and aligning individuals with measurements at both time points, paired t‑tests were performed for each protein within each treatment group. p‑values were adjusted for multiple testing (Benjamini–Hochberg FDR), and proteins with adj p < 0.05 were considered significant. The mean NPX change (6 months – baseline) determined the direction of change.
+
+Key findings
+
+- A total of 242 proteins showed significant changes in the CPA group and 73 proteins in the SPIRO group (adj p < 0.05). These numbers are close to the 245 and 91 significant proteins reported in the paper.
+- Most significant proteins displayed decreased expression after GAHT. Only a minority increased, including leptin (LEP) which rose in both groups.
+- Twenty‑six proteins were common to both regimens; notable shared hits included LEP, SPINT3 (reduced) and INSL3 (reduced), reflecting general feminizing effects. These overlap counts are comparable to the 37 common proteins reported in the study.
+- The majority of proteins were unique to one antiandrogen: 216 proteins were unique to CPA whereas 47 were unique to SPIRO. CPA‑specific changes included marked increases in immune‑related cytokines such as CXCL13 and CCL28. SPIRO‑specific changes were enriched for extracellular matrix and adhesion proteins.
+- The magnitude of change was larger in the CPA group, consistent with the greater testosterone suppression achieved with cyproterone acetate.
+
+Interpretation
+
+Feminizing GAHT leads to broad remodeling of the plasma proteome. The CPA regimen produces more extensive and larger magnitude changes than SPIRO, with most affected proteins decreasing in abundance. Shared changes across regimens represent core feminizing signatures (e.g. decreased reproductive‑tract proteins and increased leptin). Unique CPA‑associated increases of immune chemokines (CXCL13, CCL28) suggest immunomodulatory effects specific to cyproterone acetate, whereas SPIRO‑specific changes are linked to adhesion and extracellular matrix proteins. Overall, the plasma proteome shifts towards a female‑typical profile after GAHT, with regimen‑dependent differences in magnitude and immune signaling.

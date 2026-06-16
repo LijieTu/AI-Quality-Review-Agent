@@ -1,0 +1,74 @@
+Question 1 — Differential expression analysis of feminizing GAHT proteomics
+
+Total points: 100
+
+Overview
+This rubric evaluates whether the analysis correctly compares plasma protein abundance at 6 months versus baseline for cyproterone acetate (CPA) and spironolactone (SPIRO) gender‑affirming hormone therapy (GAHT) regimens using the provided Olink NPX data and metadata.  A complete answer loads and prepares the datasets, performs paired statistical testing with appropriate corrections, quantifies significant proteins and their direction of change, compares unique and shared proteins between regimens, visualizes the results, and interprets the biological implications.
+
+1. Data handling and preprocessing (20 points)
+
+Full credit (20 pts):
+• Loads the Olink NPX dataset and associated sample metadata correctly.  Restricts the analysis to GAHT samples and identifies baseline (0 months) and 6‑month samples for both the CPA and SPIRO groups.  Matches paired samples by participant identifier.  Averages duplicate assay measurements, reshapes the data to a sample × protein matrix, and handles missing values in a way that does not bias results.
+
+Partial credit (10 pts):
+• Loads the correct datasets but with minor issues (e.g., a few mis‑labelled samples or incomplete handling of duplicates or missing values) that do not substantially alter overall conclusions.
+
+No credit (0 pts):
+• Fails to load the required data, misidentifies the GAHT sample groups or timepoints, or structures the data incorrectly such that a valid analysis cannot be performed.
+
+2. Statistical testing and multiple testing correction (30 points)
+
+Full credit (30 pts):
+• For each regimen, performs a paired statistical test (e.g., paired t‑test) comparing 6 months to baseline within matched participants for every protein.  Applies an appropriate multiple‑testing correction (e.g., Benjamini–Hochberg) across proteins and defines significance at an adjusted p‑value threshold (e.g., adj p < 0.05).  Reports p‑values and adjusted p‑values in the results.
+
+Partial credit (15 pts):
+• Conducts statistical testing but uses an unpaired approach, mismatched pairs or an inappropriate multiple‑testing correction; or does not clearly report p‑values and adjusted p‑values.  These issues should not fundamentally change the conclusions.
+
+No credit (0 pts):
+• Does not perform statistical tests, uses inappropriate comparisons (e.g., baseline versus 6 months across different participants), or omits multiple‑testing correction entirely.
+
+3. Identification of significant proteins (15 points)
+
+Full credit (15 pts):
+• Reports the number of proteins that change significantly (adj p < 0.05) within each regimen.  Determines the direction of change (increase or decrease) using mean differences and provides representative examples of proteins with the largest changes.
+
+Partial credit (7 pts):
+• Reports counts of significant proteins but mislabels the direction of change for some proteins or omits representative examples.
+
+No credit (0 pts):
+• Fails to identify significant proteins or does not assess the direction of change.
+
+4. Comparison between regimens (10 points)
+
+Full credit (10 pts):
+• Identifies proteins that are unique to CPA, unique to SPIRO, and shared between the two regimens based on the set of significant proteins.  Describes the overlap accurately and quantifies the number of proteins in each category.
+
+Partial credit (5 pts):
+• Identifies overlap but misclassifies some proteins or omits counts for one of the categories.
+
+No credit (0 pts):
+• Does not compare the regimens or misinterprets the overlap entirely.
+
+5. Visualization and reporting (10 points)
+
+Full credit (10 pts):
+• Provides at least one clear figure (such as a bar plot or volcano plot) illustrating the magnitude and significance of protein changes for each regimen.  The plot includes appropriate axis labels and a legend, and corresponds to the reported results.
+
+Partial credit (5 pts):
+• Includes a figure but it contains labeling issues, omissions, or minor inaccuracies that make interpretation difficult.
+
+No credit (0 pts):
+• Does not include a relevant visualization or provides a figure unrelated to the analysis.
+
+6. Biological interpretation (15 points)
+
+Full credit (15 pts):
+• Discusses the biological meaning of the results, noting overarching patterns such as general suppression of the proteome after GAHT and highlighting any proteins that increase uniquely in one regimen.  Relates the findings to known mechanisms of feminizing GAHT and acknowledges how the results align with or differ from the published study.
+
+Partial credit (7 pts):
+• Provides some interpretation but misses important biological points or connections to the study.
+
+No credit (0 pts):
+• Offers no biological interpretation or draws incorrect conclusions unrelated to the data.
+
+Final score: /100

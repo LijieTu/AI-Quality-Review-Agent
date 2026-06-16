@@ -1,0 +1,7 @@
+Total points: 100
+1. Data handling and metadata loading (20 points)
+2. Statistical paired test and adjusted p-value < 0.05 (20 points)
+3. Significant proteins and direction of increase or decrease (20 points)
+4. Unique, shared, overlap, and consistency comparison (20 points)
+5. Visual figure, plot, table, and biological interpretation (20 points)
+Full credit, partial credit, no credit.

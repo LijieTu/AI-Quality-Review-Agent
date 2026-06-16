@@ -1,0 +1,9 @@
+Key findings
+
+- A total of 240 proteins showed significant changes in the CPA group.
+- A total of 73 proteins showed significant changes in the SPIRO group.
+- Shared significant proteins: 26.
+- Unique to CPA: 216. Unique to SPIRO: 47.
+- The paired baseline to 6-month analysis used adjusted p-values and reported increased and decreased directions for LEP, SPINT3, CXCL13, CCL28, ABCF3, ABL1, ACTB, ADA, and ALB.
+
+The biological interpretation links the changes to signaling.
